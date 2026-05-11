@@ -20,7 +20,7 @@ def add_task(tasks, description):
     }
     tasks.append(task)
     save_tasks(tasks)
-    print("Task added successfully")
+    print("Task saved successfully")
 
 def list_tasks(tasks):
     if len(tasks) == 0:
@@ -46,6 +46,19 @@ def delete_task(tasks, index):
     tasks.pop(index)
     save_tasks(tasks)
     print("Task deleted")
+
+def count_tasks(tasks):
+    print(f"Total tasks: {len(tasks)}")
+
+def add_task(tasks, description, priority="medium"):
+    task = {
+        "description": description,
+        "priority": priority,
+        "completed": False
+    }
+    tasks.append(task)
+    save_tasks(tasks)
+    print("Task with priority saved successfully")
 
 def main():
     tasks = load_tasks()
