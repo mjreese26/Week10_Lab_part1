@@ -1,0 +1,21 @@
+
+ What is the purpose of this application?
+ The purpose of this application is to track tasks as they needed to get done
+ What commands or actions does it support?
+ It supports adding, listing, marking complete, and deleting tasks.
+ Where does it store its data?
+ It stores the data in the tasks.json
+
+
+What was the hardest part of understanding this project?
+The hardest part of this project was trying to figure everything out on my own. Since this is a new program for me and I am not very well versed, it took me a little bit to remember what we did in class. I also could not figure out where the reflection fit into the repository and have no idea if I did this correctly. 
+What change was easiest to make?
+The easiest changes were in the python code itself. That I was able to just do even though my AI assistant was broken and didn’t allow me to use it to help me write the code. When I started typing the line assistance did pop up and allow me to get a bit of help there but other than that I did find this stuff the more straightforward stuff.
+What change took the most testing or debugging?
+Adding the reflection is definitely the hardest thing for me to change/add to the repository. I have no idea how to do that and got lost trying to figure it out. Adding and committing the python changes were simple. The commands from the assignment worked perfectly and made that easy sailing trying to get those to push the changes. I like that the terminal shows/tells you exactly what is going on.
+How did GitHub help you manage your work today?
+Github made everything pretty simple. Getting the assignment form github and loading it in VS code made it really easy to get the work you wanted us to work on and was super straight forward to figure out. I am glad that we learned how to use this as it seems to be the standard for computer science real world applications. The collaboration it allows would be super simple to have a buncvh of people working on one project. Since it allows people to leave comments and have a manager look over the work before the final commit this is a great filter/double check for the project to ensure everyone is on the same page and correct in there pushes. 
+If you had more time, what would you improve next?
+I would continue adding more to the priority section to allow for specific tags to be added to tasks. I would also add something that is like a task history that allows user to see the task, priority, and s short description.
+
+
